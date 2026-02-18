@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hotel booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fontawesome-free-5.15.3-web/css/all.min.css">
+
+    <script>
+        function scrollToHome() {
+          var contentSections = document.getElementsByClassName("main-background");
+          contentSections[0].scrollIntoView({ behavior: "smooth" });
+        }
+      </script>
+
+    <script>
+        function scrollToBooking() {
+          var contentSections = document.getElementsByClassName("book-section");
+          contentSections[0].scrollIntoView({ behavior: "smooth" });
+        }
+      </script>
+
+    <script>
+        function scrollToGallery() {
+          var contentSections = document.getElementsByClassName("main-gallery");
+          contentSections[0].scrollIntoView({ behavior: "smooth" });
+        }
+      </script>
+
+    <script>
+        function scrollToAbout() {
+        var notesSection = document.getElementById("client");
+        notesSection.scrollIntoView({ behavior: "smooth" });
+      }
+       </script>
+
+    <script>
+        function scrollToContact() {
+        var notesSection = document.getElementById("footer");
+        notesSection.scrollIntoView({ behavior: "smooth" });
+      }
+       </script>
+
+</head>
+<body>
+    <header class="header">
+        <a href="#" id="logo"><img src="imgaes/logo.png" alt=""></a>
+        <nav class="navbar">
+            <a href="#HomeSection" onclick="scrollToHome()">home</a>
+            <a href="#BookingSection" onclick="scrollToBooking()">booking</a>
+            <a href="#GallerySection" onclick="scrollToGallery()">gallery</a>
+            <a href="#AboutSection" onclick="scrollToAbout()">about</a>
+            <a href="#ContactSection" onclick="scrollToContact()">contact</a>
+        </nav>
+        <div class="icons">
+            
+            <div class="fas fa-user" id="myuser"></div>
+            <div class="fas fa-search" id="serach-bar"></div>
+            <div class="fas fa-bars" id="menu-bars"></div>
+        </div>
+
+        <div class="search-box">
+            <input type="search" placeholder="search here">
+        </div>
+        
+    </header>
+<!-- background image -->
+
+    <div class="main-background">
+        <div class="main-text">
+            <h2>Enjoy your Dream Vacation</h2>
+        <h1>Book Hotels, Resort and Stay package <span>at lowest price.</span></h1>
+        </div>
+        
+    </div> 
+    <!-- background image ended -->
+
+<!-- booking secton -->
+<div class="book-section">
+    <div class="inner-book">
+        <input type="text" placeholder="arrival">
+        <input type="text" placeholder="departure">
+        <input type="text" placeholder="choose room">
+        <input type="text" placeholder="state">
+        <div class="book-btn">
+            <a href="#">book now</a>
+        </div>
+    </div>
+    
+</div>
+<!-- booking secton ended -->
+<div class="our-news">
+    <h1>our <span>news</span></h1>
+    <div class="main-hotel">
+        <div class="inner-award">
+            <img src="imgaes/award1.png" alt="">
+            <h2>Superior lobby</h2>
+            <p>We fill the space content. High-quality, beautiful, solid and pleasant to the touch. Furniture and decoration of concrete? You to us.</p>
+        </div>
+        <div class="inner-award">
+            <img src="imgaes/award 2.png" alt="">
+            <h2>bars</h2>
+            <p>We fill the space content. High-quality, beautiful, solid and pleasant to the touch. Furniture and decoration of concrete? You to us.</p>
+    
+        </div>
+        <div class="inner-award">
+            <img src="imgaes/award 3.png" alt="">
+            <h2>Cozy Pool</h2>
+            <p>We fill the space content. High-quality, beautiful, solid and pleasant to the touch. Furniture and decoration of concrete? You to us.</p>
+    
+        </div>
+        <div class="inner-award">
+            <img src="imgaes/award4.png" alt="">
+            <h2>Soble Rooms</h2>
+            <p>We fill the space content. High-quality, beautiful, solid and pleasant to the touch. Furniture and decoration of concrete? You to us.</p>
+    
+        </div>
+        <div class="inner-award">
+            <img src="imgaes/lobby room.jpg" alt="">
+            <h2>Aeslobby Rooms</h2>
+            <p>We fill the space content. High-quality, beautiful, solid and pleasant to the touch. Furniture and decoration of concrete? You to us.</p>
+        </div>
+        <div class="inner-award">
+            <img src="imgaes/award6.png" alt="">
+            <h2>Superior Soble Rooms</h2>
+            <p>We fill the space content. High-quality, beautiful, solid and pleasant to the touch. Furniture and decoration of concrete? You to us.</p>
+    
+        </div>
+    </div>
+    
+</div>
+<!-- our rooms ended -->
+<!-- roomes -->
+   <div class="our-rooms">
+       <h1>our <span>rooms and suites</span></h1>
+       <div class="inner-rooms">
+           <div class="room-box">
+               <img src="imgaes/single.jpg" alt="">
+               <div class="beds">
+                   <span>single bed</span><i class="fas fa-bed"></i>
+               </div>
+               <div class="book-room-btn">
+                <a href="#" class="book-room">Book now</a>
+            </div>
+           </div>
+
+           <div class="room-box">
+            <img src="imgaes/doubles.jpg" alt="">
+            <div class="beds">
+                <span>double bed</span><i class="fas fa-bed"></i>
+            </div>
+            <div class="book-room-btn">
+                <a href="#" class="book-room">Book now</a>
+            </div>
+        </div>
+
+        <div class="room-box">
+            <img src="imgaes/king.jpg" alt="">
+            <div class="beds">
+                <span>king bed</span><i class="fas fa-bed"></i>
+            </div>
+           
+                <div class="book-room-btn">
+                    <a href="#" class="book-room">Book now</a>
+                </div>
+   
+            
+        </div>
+       </div>
+   </div>
+
+<!-- roomes ended -->
+<div class="second-background">
+    <div class="second-text">
+        <h1>summer</h1>
+        <h2>weather</h2>
+    </div>
+</div>
+
+<!-- our gallery -->
+
+<div class="gallery">
+    <h1>Our <span>gallery</span></h1>
+    <div class="main-gallery">
+        <div class="inner-gallery">
+                <img src="imgaes/g1.jpg" alt="">
+            
+        </div>
+        <div class="inner-gallery">
+            <img src="imgaes/g2.jpg" alt="">
+           
+        </div>
+        <div class="inner-gallery">
+            <img src="imgaes/g3.jpg" alt="">
+        </div>
+        <div class="inner-gallery">
+            <img src="imgaes/g4.jpg" alt="">
+        </div>
+        <div class="inner-gallery">
+            <img src="imgaes/g5.jpg" alt="">
+        </div>
+        <div class="inner-gallery">
+            <img src="imgaes/g6.jpg" alt="">
+        </div>
+    </div>
+</div>
+
+<!-- About -->
+
+<section class id="client">
+    <div class="section__container client__container">
+      <h2 class="section__header">About|Our Team</h2>
+      <div class="client__grid">
+        <div class="client__card">
+          <img src="imgaes/team1.jpg" alt="Kylie S. Bete" />
+          <p>Hi, I'm Kylie S. Bete</p>   
+          <p>Manager</p>
+          <p>Age: 20</p>
+          <p>Address: Zone 2-A Cugman,CDO</p>
+          <p>Motto: "Embrace the journey, 
+            cherish the moments." </p>
+        </div>
+        <div class="client__card">
+          <img src="imgaes/team2.jpg" alt="Aljohn Arranguez" />
+          <p>Hi, I'm Aljohn Arranguez</p>   
+          <p>Manager</p>
+          <p>Age: 21</p>
+          <p>Address: Carmen,CDO</p>
+          <p>Motto: "Every day is a second chance." </p>
+        </div>
+        <div class="client__card">
+          <img src="imgaes/team3.jpg" alt="Pamela Joy G. Vinuya" />
+          <p>Hi, I'm Pamela Joy G. Vinuya</p>   
+          <p>Manager</p>
+          <p>Age: 24</p>
+          <p>Address: Baloy,CDO</p>
+          <p>Motto: "Live a life less ordinary." </p>
+        </div>
+        <div class="client__card">
+           <img src="imgaes/team4.jpg" alt="Joel Banglos Jr." />
+          <p>Hi, I'm Joel Banglos Jr.</p>   
+          <p>Manager</p>
+          <p>Age: 20</p>
+          <p>Address: Baloy,CDO</p>
+          <p>Motto: "Tomorrow is Another Day." </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<!-- map -->
+
+<section class="map top">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d14131.036667732067!2d85.32395955!3d27.69383745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2snp!4v1637755481449!5m2!1sen!2snp" width="600" height="450" style="border:0;"
+      allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<!-- footer -->
+
+<footer class id="footer">
+    <div class="section__container footer__container">
+      <div class="footer__col">
+        <h3>Recent News</h3>
+        <p>
+         Our Sexhet Island Boat Tour Is Just for you</p>
+        <p>Chill and Escape in Our Natural Shelters</p>
+        <p>Live Music Concerts at Luviana</p>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <p>About Us</p>
+        <p>Our Team</p>
+        <p>Blog</p>
+        <p>Book</p>
+        <p>Contact Us</p>
+      </div>
+      <div class="footer__col">
+        <h4>Legal</h4>
+        <p>FAQs</p>
+        <p>Terms & Conditions</p>
+        <p>Privacy Policy</p>
+      </div>
+      <div class="box">
+        <h3>Contact Us</h3>
+        <ul>
+          <li>3015 Grand Ave, Cocount Grove 14356</li>
+          <li><i class="far fa-envelope"></i>hotelmarriott@gmail.com </li>
+          <li><i class="far fa-phone-alt"></i>123 456 7898 </li>
+          <li><i class="far fa-phone-alt"></i>123 456 7898 </li>
+          <li><i class="far fa-comments"></i>24/7 Customer Services </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bar">
+      Copyright © 2024 Web System. All rights reserved.
+    </div>
+  </footer>
+</body>
+ </html>
